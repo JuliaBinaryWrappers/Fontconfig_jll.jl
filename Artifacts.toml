@@ -1,160 +1,160 @@
 [[Fontconfig]]
 arch = "aarch64"
-git-tree-sha1 = "4be1c4c1ab1d2da95bde73a991a3149c4bfed1e6"
+git-tree-sha1 = "c6187adf207fb53aa0e4833c5823d2fe7e831a61"
 os = "macos"
 
     [[Fontconfig.download]]
-    sha256 = "a7fe069aca9641d87d6e9adf6c8d64dfe1a99802abb28b773aa8868d0a6fdabc"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.aarch64-apple-darwin.tar.gz"
+    sha256 = "2c782e0bd5134e246594fa7b31cac81b98525a54364d70e1cd7d3aaf9e70a60b"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.aarch64-apple-darwin.tar.gz"
 [[Fontconfig]]
 arch = "aarch64"
-git-tree-sha1 = "f9a4fe32724e25c7464b5f269c339282f89e0a84"
+git-tree-sha1 = "1fc7dfdfa2399fe744293cedb220b1ff87f2d944"
 libc = "glibc"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "4a1e42ae2aa24c6996859a18ce5117695943597b797c36135f075da3e726b7fa"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.aarch64-linux-gnu.tar.gz"
+    sha256 = "0da5f172b0f8c86ce57676f844d71a94116c6b42ecdf166bd3a27e99e4ed5173"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.aarch64-linux-gnu.tar.gz"
 [[Fontconfig]]
 arch = "aarch64"
-git-tree-sha1 = "4857f3a02062839444a93fcef4586388a7de6ae9"
+git-tree-sha1 = "981aa2c3313886e42173fdeb1befd60ac4901773"
 libc = "musl"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "6ab0a75b90af0a592fee602accd77487703180de96da57c23502037da2fbd539"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.aarch64-linux-musl.tar.gz"
+    sha256 = "e169ba72ee2b2f9c5aa1e3c8cf76b9876b7d70058d8336c15be981838fc28311"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.aarch64-linux-musl.tar.gz"
 [[Fontconfig]]
 arch = "aarch64"
-git-tree-sha1 = "96285fa47614ed3de9e2d05e4a5b2b1863bcf40f"
+git-tree-sha1 = "332b1f0e498b6026c32a9fb50b5ff26ebf5f66ac"
 os = "freebsd"
 
     [[Fontconfig.download]]
-    sha256 = "9d25c040006db8e906f899a25160abbd588f792d1c378641b4866aa21494a5e4"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "825cd4c490e72665717a3fec77a5d18903ea527bb5f7dfd84e9e2bae3e5a994f"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.aarch64-unknown-freebsd.tar.gz"
 [[Fontconfig]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "adca3a8ff529005f1f8def7a6876db120a4e46c8"
+git-tree-sha1 = "a345b594b6e9a1247fcae48bbb54c8e7de1f4c47"
 libc = "glibc"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "2bdd56ca6510ea2873c1f6eb71edba3a27cd79a5b1f460adb82230479ae8cc44"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "3cdced894b09459d830aae4e89750468b5aea6bfdb19a62c91881f39ef3c78cd"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.armv6l-linux-gnueabihf.tar.gz"
 [[Fontconfig]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "c495d97f1f25006e8ada06bfcbf6155205ac6e52"
+git-tree-sha1 = "800dda4c20c021e0ff1c8dce26a40bf5d0605996"
 libc = "musl"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "04cb9d369741f4ef3b8ca5d6abfda3d70dc106b0e269d494438ed34551372243"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "51a058982bf488545bbcf9a0bb4a88304f0d19f4974513567afce4926f374a44"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.armv6l-linux-musleabihf.tar.gz"
 [[Fontconfig]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "218be98b96f7470c491026632b430bb0e290cf0e"
+git-tree-sha1 = "d1042b5e0da0ae4b106ac22f65d61a3956d52097"
 libc = "glibc"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "e17e8ea9d7cd940fe36aed956d975bd9a8cf72587e0dd1d26615dc4637693575"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "89e3b49c3f68f129be601d7572cd03948a6a4ca1b4c8c2987a7da3cc6b54a28e"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.armv7l-linux-gnueabihf.tar.gz"
 [[Fontconfig]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "79eba5a1cda557baca3e219edda399913384f21d"
+git-tree-sha1 = "25d9dfbd3fc4c1d1ea30141d1e85892157e9f578"
 libc = "musl"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "e26382b59139f4d35220f8f49ede1543273ecdd93b5a4f2903c4f158706fe3fe"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "ffc7e4d5e61bcad935d301e480730e54cabd358a196d7a1b0fb91586c7ea319f"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.armv7l-linux-musleabihf.tar.gz"
 [[Fontconfig]]
 arch = "i686"
-git-tree-sha1 = "30c4a9a9bfec752a46c902aee2f4ae6bb48fb3d0"
+git-tree-sha1 = "c5f7d5c97c323389a06090b7ca352cb3a9381117"
 libc = "glibc"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "5d93118d178e2c12037140387bb47ab20fb47b7af68583217aa1765a2f494949"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.i686-linux-gnu.tar.gz"
+    sha256 = "c40f23307afb14c27ebb620a1b50f99be5821574fc9b446609cf7dd76dc8220f"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.i686-linux-gnu.tar.gz"
 [[Fontconfig]]
 arch = "i686"
-git-tree-sha1 = "7ff40345166197b080a47b31594ea09fd679ab06"
+git-tree-sha1 = "16d5da719168a2b9dc98825ee3b0bb0e701a380b"
 libc = "musl"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "58c01d9f9db8afee89ecb6bedd8ee9838648a601ece5f7a4d3f9b5e3f6a644d3"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.i686-linux-musl.tar.gz"
+    sha256 = "6087cf921af679e4d62fcedaddaa19e6d09576249fed3881ba3d3c5eda629dc8"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.i686-linux-musl.tar.gz"
 [[Fontconfig]]
 arch = "i686"
-git-tree-sha1 = "f719021e8b361e85cc65f19110416b9c6d308d9f"
+git-tree-sha1 = "e010676c06ec71d0ce16c5b99136dbc29e7eda8b"
 os = "windows"
 
     [[Fontconfig.download]]
-    sha256 = "ea16942bda12b2a3282aa564cec9794f67a5fea1918b4fcb09cb21ce81f2670d"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.i686-w64-mingw32.tar.gz"
+    sha256 = "308b4349f1fcceeef73ee763c1bb7f6ad1c6b1638de04722734f39792141386a"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.i686-w64-mingw32.tar.gz"
 [[Fontconfig]]
 arch = "powerpc64le"
-git-tree-sha1 = "6351458835b3c4c9817c47e7546f52c5547a12d2"
+git-tree-sha1 = "6bcebe4a26dc5a1b2e3f79e753635b669cab040d"
 libc = "glibc"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "f80f65d99c73901788aa6455b90666318b864e6b3dca6e54716182ce25e19ffb"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "b3a9567c0b4363c6f851579a0d607cff7516016e742204406669457bde45a75b"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.powerpc64le-linux-gnu.tar.gz"
 [[Fontconfig]]
 arch = "riscv64"
-git-tree-sha1 = "e018bb05a1298c93cfe2a441756c855a3c751d39"
+git-tree-sha1 = "9fc44b5d129384a17e3dd2d1007b54925282e3c8"
 libc = "glibc"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "b6a9db5a51830b2a8030061432fb9fcda76bf8926508fe0e30d1f992d29dbf7e"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.riscv64-linux-gnu.tar.gz"
+    sha256 = "55eeb45b0e50c95ecf176e9e510c3e86d09ae50e95a3c17940674fb04509dfc9"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.riscv64-linux-gnu.tar.gz"
 [[Fontconfig]]
 arch = "x86_64"
-git-tree-sha1 = "ea0b42acd883cbd193253b454e0d4eb2c78908eb"
+git-tree-sha1 = "31cb4e1cd9da5f9446db354110c0dfc2f6ffc05c"
 os = "macos"
 
     [[Fontconfig.download]]
-    sha256 = "1ffd9a374a627192b6b97935872ae41fdb2ad4aa3f2c396838c2644a6eae1038"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.x86_64-apple-darwin.tar.gz"
+    sha256 = "0edcdf96e8fae460c5bc1b7e94224539fc254adcb90c03afc3ba1b52a2f36305"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.x86_64-apple-darwin.tar.gz"
 [[Fontconfig]]
 arch = "x86_64"
-git-tree-sha1 = "f16f060d615c9b45f1c55d76d9c63f8543a3cb71"
+git-tree-sha1 = "7db3b5fb627948312acf132552ba08ddf0f22080"
 libc = "glibc"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "1e1887f868b302ee2b8e0a76c7d1d6b81fd81819b55dc851852be11c3b4eb809"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.x86_64-linux-gnu.tar.gz"
+    sha256 = "877ea8dc8e62af9ca629f9db3d261225e3e98eab274d6575e20062372e625465"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.x86_64-linux-gnu.tar.gz"
 [[Fontconfig]]
 arch = "x86_64"
-git-tree-sha1 = "2202bfac3c6cf28da81462df0b45603c1ea75731"
+git-tree-sha1 = "38d8c0283da383ebceda9c975c5011bcb487cb6a"
 libc = "musl"
 os = "linux"
 
     [[Fontconfig.download]]
-    sha256 = "5e2b85f688232c6b557ad4976e9a1c48de7f7def651354d3b226c22e20f09dce"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.x86_64-linux-musl.tar.gz"
+    sha256 = "e9a617095eb9fd5c841609fe64356770e96b4c0cd8a1a38dfdf7b5a434bdb181"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.x86_64-linux-musl.tar.gz"
 [[Fontconfig]]
 arch = "x86_64"
-git-tree-sha1 = "d42894e68cd6da9ff988790da0134606341412e4"
+git-tree-sha1 = "8610bcd1e238c30dbbdf8985833ad2c933ae8f12"
 os = "freebsd"
 
     [[Fontconfig.download]]
-    sha256 = "0d8ffdeaf4a6037144eab6fbdb10eff7762ff7631740b289e5e17b5279fdccbf"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "428d4a91ea636d5a039999a415e154bf9e42c66d66c11519d4d0c527bb8553fe"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.x86_64-unknown-freebsd.tar.gz"
 [[Fontconfig]]
 arch = "x86_64"
-git-tree-sha1 = "f2a42927420db5a6f8d5a720254e259ce0002b96"
+git-tree-sha1 = "c024d2d7fd9ebf6b8e700a99727238260595434e"
 os = "windows"
 
     [[Fontconfig.download]]
-    sha256 = "99467a132fa973c0eb0c31368d3a41fbf2c3020f4d47306285e0b5f576abfb94"
-    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.18.4+0/Fontconfig.v2.18.4.x86_64-w64-mingw32.tar.gz"
+    sha256 = "fd6f8caa6333849b3ff675c8240fa7f844ff751ca70e642caa0c4c6b3f8a0c2b"
+    url = "https://github.com/JuliaBinaryWrappers/Fontconfig_jll.jl/releases/download/Fontconfig-v2.19.0+0/Fontconfig.v2.19.0.x86_64-w64-mingw32.tar.gz"
